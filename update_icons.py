@@ -86,6 +86,11 @@ ICONS = {
         "name": "telegram",
         "filename": "telegram.png",
     },
+    "open-webui": {
+        "type": "homarr",
+        "name": "open-webui",
+        "filename": "open-webui.png",
+    },
     "discord": {
         "type": "homarr",
         "name": "discord",
