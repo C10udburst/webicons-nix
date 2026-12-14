@@ -26,6 +26,7 @@
         "google-calendar" = pkgs.runCommand "google-calendar.png" {} "cp ${./icons/google-calendar.png} $out";
         "whatsapp" = pkgs.runCommand "whatsapp.png" {} "cp ${./icons/whatsapp.png} $out";
         "telegram" = pkgs.runCommand "telegram.png" {} "cp ${./icons/telegram.png} $out";
+        "open-webui" = pkgs.runCommand "open-webui.png" {} "cp ${./icons/open-webui.png} $out";
         "discord" = pkgs.runCommand "discord.png" {} "cp ${./icons/discord.png} $out";
         "messenger" = pkgs.runCommand "messenger.png" {} "cp ${./icons/messenger.png} $out";
         "youtube-music" = pkgs.runCommand "youtube-music.png" {} "cp ${./icons/youtube-music.png} $out";
@@ -57,6 +58,7 @@
         "google-calendar" = ./icons/google-calendar.png;
         "whatsapp" = ./icons/whatsapp.png;
         "telegram" = ./icons/telegram.png;
+        "open-webui" = ./icons/open-webui.png;
         "discord" = ./icons/discord.png;
         "messenger" = ./icons/messenger.png;
         "youtube-music" = ./icons/youtube-music.png;
